@@ -40,5 +40,5 @@
 > 
 > `Advanced Macroeconomics` • **The Solow Growth Model** • [Notes](notes/solow_model/solow.pdf)
 >
-> `Intermediate Macroeconomics` • **Macroeconomics-N. Gregory Mankiw(Chapter 1~8,10,11,13)** • [Notes](notes/Macroeconomics_Mankiw/宏观_曼昆.pdf)
+> `Intermediate Macroeconomics` • **Macroeconomics-N. Gregory Mankiw(Chapter 1~8,10,11,13)** • [Handwritten Notes](notes/Macroeconomics_Mankiw/宏观_曼昆.pdf)
 > 
