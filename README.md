@@ -39,6 +39,8 @@
 > `Method Toolbox` • **Linear Quadratic** • [Notes](notes/lq/lq_notes.pdf)
 > 
 > `Advanced Macroeconomics` • **The Solow Growth Model** • [Notes](notes/solow_model/solow.pdf)
->
+> 
+> `Advanced Macroeconomics` • **The Basic New Keynesian Model** • [Notes](notes/basic_nk/basic_nk.pdf)
+> 
 > `Intermediate Macroeconomics` • **Macroeconomics-N. Gregory Mankiw(Chapter 1~8,10,11,13)** • [Handwritten Notes](notes/Macroeconomics_Mankiw/宏观_曼昆.pdf)
 > 
