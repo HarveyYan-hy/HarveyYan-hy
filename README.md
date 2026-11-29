@@ -1,4 +1,4 @@
-**I am a PhD student in economics, and I use this space to share my study notes and make research-related materials publicly available.**
+**I am a PhD student in economics, and I use this space to share my study notes and make research-related materials publicly available. Having benefited greatly from the resources generously shared by others throughout my studies, I hope that sharing my own materials can be helpful to others as well.**
 
 > ## 🎓 Education
 >
